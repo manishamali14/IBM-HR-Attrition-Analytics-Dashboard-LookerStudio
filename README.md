@@ -6,7 +6,7 @@ Employee attrition is a big cost for any company because hiring and training new
 
 ## Live Dashboard
 
-You can view and interact with the dashboard here: [IBM HR Attrition Dashboard (Looker Studio)](https://datastudio.google.com/reporting/b53fb952-be57-4831-82cd-1b9e0f2b721a/page/p_kssavarv7d)
+You can view and interact with the dashboard here: [IBM HR Attrition Dashboard (Looker Studio)](https://datastudio.google.com/reporting/b53fb952-be57-4831-82cd-1b9e0f2b721a/page/raz9F)
 
 ## Project Requirements
 
