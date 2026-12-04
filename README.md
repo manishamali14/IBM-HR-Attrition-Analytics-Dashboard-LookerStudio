@@ -4,6 +4,10 @@
 
 Employee attrition is a big cost for any company because hiring and training new people takes a lot of time and money. In this project I built an interactive two page dashboard in Google Looker Studio using the IBM HR Analytics dataset. My goal was to find out which employees are leaving, why they might be leaving, and what HR can do to keep them.
 
+## Live Dashboard
+
+You can view and interact with the dashboard here: [IBM HR Attrition Dashboard (Looker Studio)](https://datastudio.google.com/reporting/b53fb952-be57-4831-82cd-1b9e0f2b721a/page/p_kssavarv7d)
+
 ## Project Requirements
 
 * Show the overall attrition rate and key HR numbers at a glance
